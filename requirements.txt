@@ -1,0 +1,22 @@
+# Core DL (CPU default — change if using CUDA)
+torch==2.1.2
+torchvision==0.16.2
+torchaudio==2.1.2
+
+# Scientific stack
+numpy==1.24.4
+scipy==1.10.1
+scikit-learn==1.3.2
+
+# Visualization
+matplotlib==3.7.3
+seaborn==0.12.2
+
+# Image processing
+pillow==10.2.0
+
+# Config system (ViT)
+ml-collections==0.1.1
+
+# CLIP
+git+https://github.com/openai/CLIP.git
